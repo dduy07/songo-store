@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-[#f7f5f0] text-ink antialiased;
+}
+
+a {
+  @apply transition hover:opacity-80;
+}
+
+.section-title {
+  @apply text-3xl font-black uppercase tracking-[0.18em] md:text-5xl;
+}
